@@ -1,0 +1,7 @@
+# Core Logic & Data Processing
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Synthetic Data Utilities (Optional for full generation)
+faker>=13.0.0
+tqdm>=4.62.0
